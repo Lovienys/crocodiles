@@ -1,7 +1,7 @@
 
 body {
-    background: #f7f7f7;
-    color: #FF95B2;
+    background: #ffe6db;
+    color: #a5163c;
     font-family: "Merriweather Sans", sans-serif;}
 
 section, header {
@@ -65,7 +65,7 @@ blockquote {
 
 #logo {
     font-size: 2rem;
-    color: #f7f7f7;
+    color: #ffe6db;
     
     font-weight: 600;
     padding-left: 35px;
@@ -106,7 +106,7 @@ nav ul li {
 nav a {
     border-bottom: none;
     text-decoration: none; /* ADD THIS */
-    color: #f7f7f7;
+    color: #ffe6db;
     padding: 10px;
 }
 
