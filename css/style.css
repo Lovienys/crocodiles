@@ -1,7 +1,7 @@
 
 body {
     background: #f7f7f7;
-    color: #333333;
+    color: #FF95B2;
     font-family: "Merriweather Sans", sans-serif;}
 
 section, header {
@@ -19,7 +19,7 @@ h1, h2, blockquote {
 
 h1 {font-size: 7.594rem;
     line-height: 1.1;
-    color: #BA1C34;
+    color: #a90d4b;
     margin: 5rem 0 1rem 0;}
 
 h2 {font-size: 2.250rem;
@@ -36,7 +36,7 @@ header p
     {font-family: "Merriweather Sans", sans-serif;
     font-size: 1.5rem;
     font-weight: 300;
-    color: #092b74;}
+    color: #FF95B2;}
 
 p, blockquote {
     margin-bottom: 1.5rem;
@@ -55,7 +55,7 @@ blockquote {
 /*-- navigation --*/
 
 .responsivenav {
-    background: #BA1C34;
+    background: #a90d4b;
     padding-bottom: 10px;
     /* font-display: flex; */
     display: flex;
@@ -111,7 +111,7 @@ nav a {
 }
 
 nav a:hover {
-    color: #BA1C34;
+    color: #a90d4b;
     transition: all 0.3s ease-in-out;
 }
 
@@ -132,7 +132,7 @@ nav a:hover {
 } 
 
 footer {
-   background: #092b74;
+   background: #FF95B2;
    color: #f7f7f7;
    text-align: center;
    padding: 3rem 0;
