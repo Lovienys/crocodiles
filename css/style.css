@@ -15,7 +15,7 @@ h1, h2 {
     font-family: "Merriweather", serif;}
 
 h1, h2, blockquote {
-  color: ##BA1C34;}
+  color: #BA1C34;}
 
 h1 {font-size: 7.594rem;
     line-height: 1.1;
@@ -41,7 +41,9 @@ header p
 p, blockquote {
     margin-bottom: 1.5rem;
     line-height: 1.5}
-
+hr {
+    margin: 5rem 0rem 0;
+}
 blockquote {
     font-family: "Merriweather", serif;
     line-height: 1.6;
@@ -51,6 +53,13 @@ blockquote {
     text-indent: -0.6rem;
     margin: 4rem 0 2rem 0;
     } 
+
+    .gridimage {
+        display: grid;
+        column-gap: 10px;
+        grid-template-columns: repeat(auto-fill, minimax(300px, 1fr));
+        margin: 2rem 0
+    }
 
 /*-- navigation --*/
 
