@@ -1,7 +1,7 @@
 
 body {
     background: #ffe6db;
-    color: #a5163c;
+    color: #000000;
     font-family: "Merriweather Sans", sans-serif;}
 
 section, header {
@@ -15,15 +15,15 @@ h1, h2 {
     font-family: "Merriweather", serif;}
 
 h1, h2, blockquote {
-  color: #BA1C34;}
+  color:#0f7198;}
 
 h1 {font-size: 6.594rem;
     line-height: 1.1;
-    color: #a90d4b;
-    margin: 5rem 0 1rem 0;}
+    color: #b8740f;
+    margin: 5rem 2 1rem 0;}
 
 h2 {font-size: 2.250rem;
-    margin: 6rem 0 2rem 0;}
+    margin: 4rem 2 2rem 0;}
 
 header h2 {
     font-family: "Merriweather Sans", sans-serif;
@@ -36,7 +36,7 @@ header p
     {font-family: "Merriweather Sans", sans-serif;
     font-size: 1.5rem;
     font-weight: 300;
-    color: #FF95B2;}
+    color: #b8740f;}
 
 p, blockquote {
     margin-bottom: 1.5rem;
@@ -64,7 +64,7 @@ blockquote {
 /*-- navigation --*/
 
 .responsivenav {
-    background: #a90d4b;
+    background: #414813;
     padding-bottom: 10px;
     /* font-display: flex; */
     display: flex;
@@ -87,12 +87,12 @@ blockquote {
 /*-- STYLING LINKS --*/
 
 a {
-    color: #db4970;
+    color: #414813;
     text-decoration: none;
     border-bottom: 2px dotted;
     font-weight: 600;}
 a:hover {
-    color: #FF95B2;
+    color: #be7810;
     transition: all 0.3s ease-in-out;}
 
 nav {
@@ -120,7 +120,7 @@ nav a {
 }
 
 nav a:hover {
-    color: #a90d4b;
+    color: #414813;
     transition: all 0.3s ease-in-out;
 }
 
@@ -141,7 +141,7 @@ nav a:hover {
 } 
 
 footer {
-   background: #FF95B2;
+   background:#092b74;
    color: #f7f7f7;
    text-align: center;
    padding: 3rem 0;
