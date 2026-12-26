@@ -41,8 +41,6 @@ header p
 p, blockquote {
     margin-bottom: 1.5rem;
     line-height: 1.5}
-hr {
-    margin: 5rem 0rem 0;
 }
 blockquote {
     font-family: "Merriweather", serif;
@@ -53,7 +51,9 @@ blockquote {
     text-indent: -0.6rem;
     margin: 4rem 0 2rem 0;
     } 
-
+hr {    
+    margin: 5rem 0 2rem 0;
+}
     .gridimage {
         display: grid;
         column-gap: 10px;
